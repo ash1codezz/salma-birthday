@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#170d2b">
+  <title>For Salma, with love ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Allura&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <nav class="topbar">
+    <a class="monogram" href="#home">S<span>✦</span></a>
+    <span class="top-note">A LITTLE WORLD, JUST FOR YOU</span>
+    <a class="nav-link" href="#letter">your letter ↓</a>
+  </nav>
+
+  <main>
+
+    <section class="hero section" id="home">
+
+      <div class="eyebrow">✧ JANUARY 16 · YOUR DAY ✧</div>
+
+      <p class="pre-title">To my favourite girl,</p>
+
+      <h1>
+        Happy Birthday,<br>
+        <em>Salma.</em>
+      </h1>
+
+      <p class="hero-copy">
+        If I could wrap up all the little moments that make you special
+        and put them in one place, it would look a little like this.
+      </p>
+
+      <button class="primary-button" id="openNote">
+        Open your little surprise <span>↗</span>
+      </button>
+
+      <div class="hero-photo-wrap">
+        <div class="photo-glow"></div>
+
+        <img class="hero-photo"
+             src="images/memory1.webp"
+             alt="Aisha and Salma">
+
+        <span class="photo-caption">
+          one of my favourite people ♡
+        </span>
+
+        <span class="orbit orbit-a">✦</span>
+        <span class="orbit orbit-b">✧</span>
+      </div>
+
+      <a class="scroll-cue" href="#countdown">
+        SCROLL A LITTLE ↓
+      </a>
+
+    </section>
+
+
+    <section class="countdown-section section" id="countdown">
+
+      <div class="section-kicker">THE BIG LITTLE DAY</div>
+
+      <h2>Counting down to <em>you.</em></h2>
+
+      <p class="muted">
+        January 16 deserves its own little celebration.
+      </p>
+
+      <div class="countdown" id="countdownNumbers">
+
+        <div>
+          <strong id="days">—</strong>
+          <span>DAYS</span>
+        </div>
+
+        <i>:</i>
+
+        <div>
+          <strong id="hours">—</strong>
+          <span>HOURS</span>
+        </div>
+
+        <i>:</i>
+
+        <div>
+          <strong id="minutes">—</strong>
+          <span>MINUTES</span>
+        </div>
+
+        <i>:</i>
+
+        <div>
+          <strong id="seconds">—</strong>
+          <span>SECONDS</span>
+        </div>
+
+      </div>
+
+      <p class="countdown-foot" id="countdownMessage">
+        A new chapter is almost here ✧
+      </p>
+
+    </section>
+
+
+    <section class="letter-section section" id="letter">
+
+      <div class="letter-card">
+
+        <div class="letter-top">
+          <span>A LETTER FOR YOU</span>
+          <span>♡</span>
+        </div>
+
+        <div class="letter-inner">
+
+          <p class="script-small">My dear Salma,</p>
+
+          <h2>
+            Some people make<br>
+            ordinary days feel <em>golden.</em>
+          </h2>
+
+          <p>
+            I don't know if I tell you this enough, but I'm genuinely
+            so grateful that I have you in my life. Sometimes I think
+            the loveliest friendships aren't made up only of huge
+            moments or extraordinary stories. Sometimes they're made
+            of the simplest things: you coming over to my house, us
+            sitting together and talking about absolutely everything,
+            laughing at things that probably aren't even that funny,
+            and somehow turning an ordinary afternoon into a memory
+            I know I'll look back on fondly.
+          </p>
+
+          <p>
+            One of my favourite things about having you around is that
+            I get to see all the little sides of you. The silly side,
+            the playful side, the thoughtful side, and even the quieter
+            side that not everyone gets to see. I know that expressing
+            what you're feeling isn't always easy for you, and that
+            sometimes you would rather keep things tucked away inside.
+            I never want you to feel like you have to force yourself
+            to explain something before you're ready. You can talk to
+            me when you want to, take your time when you need to, or
+            simply sit beside me without saying a word. You don't
+            have to perform happiness or find the perfect sentence
+            to deserve a safe place.
+          </p>
+
+          <p>
+            I hope you know that I'm always happy to listen, even when
+            the story comes out in the most confusing order possible,
+            even when you don't know exactly what you're trying to say,
+            and even when all you need is someone to stay and keep you
+            company. I may not always have the perfect advice, but I
+            will always want to understand you. Your feelings matter,
+            including the ones you struggle to put into words.
+          </p>
+
+          <p>
+            And then there's our very important chef-and-customer
+            arrangement. I take my title as your favourite chef
+            extremely seriously, obviously. I hope you're prepared
+            for many more meals, snacks, kitchen visits, and highly
+            professional food reviews from you. At this point, I'm
+            starting to think that my wardrobe and my kitchen are
+            both community property, considering how naturally you
+            make yourself at home. Honestly, I wouldn't have it
+            any other way.
+          </p>
+
+          <p>
+            I love that we have pictures and little moments to look
+            back on, but what I love even more is knowing that there
+            are so many memories we haven't made yet. More random
+            conversations, more laughing until our stomachs hurt,
+            more pictures we take without thinking too much about
+            them, more days at my house, and more stories that will
+            only make sense to us. I hope we never run out of those
+            little things.
+          </p>
+
+          <p>
+            For this new year of your life, I wish you a kind of
+            happiness that doesn't ask you to pretend. I hope you
+            find peace in places where you used to feel overwhelmed,
+            confidence in the parts of yourself you sometimes doubt,
+            and people who make it easy to be completely yourself.
+            I hope you get to experience the sort of care that feels
+            gentle and consistent, and that you never have to question
+            whether you deserve it. You deserve to be celebrated on
+            the loud, happy days and cared for on the quiet, difficult
+            ones, too.
+          </p>
+
+          <p>
+            Thank you for trusting me with the parts of yourself you
+            choose to share. Thank you for every visit, every laugh,
+            every conversation, and every little moment that has
+            become special simply because you were there. I hope this
+            website reminds you, even for a second, that you are
+            appreciated more than you probably realise. I'm so lucky
+            to call you my best friend, Salma. Here's to you, and to
+            all the lovely things still waiting for us.
+          </p>
+
+          <p class="letter-signoff">
+            Always cheering for you,
+          </p>
+
+          <div class="signature">
+            Aisha<span>♡</span>
+          </div>
+
+        </div>
+
+        <div class="letter-bottom">
+          MADE WITH LOVE, JUST FOR YOU · 16.01.2027
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <section class="memories-section section" id="memories">
+
+      <div class="section-kicker">LITTLE PIECES OF US</div>
+
+      <h2>Moments I want to <em>keep.</em></h2>
+
+      <p class="muted">
+        A tiny gallery for a few very lovely memories.
+      </p>
+
+      <div class="gallery">
+
+        <figure class="gallery-large">
+          <img src="images/memory2.webp" alt="Aisha and Salma">
+          <figcaption>
+            the kind of moment that makes me smile later
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-small">
+          <img src="images/memory3.webp" alt="Salma">
+          <figcaption>
+            wearing my top like it was yours all along ♡
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-extra">
+          <img src="images/memory4.webp" alt="Aisha and Salma">
+          <figcaption>
+            one more for the collection ♡
+          </figcaption>
+        </figure>
+
+      </div>
+
+      <p class="gallery-note">
+        More memories to add, more stories still to make. ✧
+      </p>
+
+    </section>
+
+
+    <section class="surprise-section section">
+
+      <div class="section-kicker">A LITTLE REMINDER</div>
+
+      <h2>For the days you forget...</h2>
+
+      <p class="muted">
+        A small reminder, whenever you need one.
+      </p>
+
+      <div class="surprise-box">
+
+        <div class="sparkle">✧</div>
+
+        <p id="surpriseText">
+          You don't have to be cheerful or have everything figured
+          out to be loved and appreciated.
+        </p>
+
+        <button class="text-button" id="nextSurprise">
+          A little more, please ↗
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <section class="final-section section">
+
+      <div class="final-star">✦</div>
+
+      <p class="section-kicker">
+        THAT'S NOT ALL, OF COURSE
+      </p>
+
+      <h2>
+        Here's to more food,<br>
+        more laughter, and <em>more us.</em>
+      </h2>
+
+      <p class="final-copy">
+        Happy birthday, Salma. I hope this year is as lovely as the
+        happiness you bring into the lives around you.
+      </p>
+
+      <button class="primary-button" id="secretButton">
+        One last little thing <span>♡</span>
+      </button>
+
+      <div class="secret-message hidden" id="secretMessage">
+
+        <span>✧ A SECRET JUST FOR YOU ✧</span>
+
+        <p>
+          Whenever the world feels a little too loud, remember you
+          have a place where you can just be yourself. No perfect
+          explanation required. Your favourite chef's kitchen is
+          always accepting guests. ♡
+        </p>
+
+      </div>
+
+      <div class="final-signature">Aisha</div>
+
+      <p class="final-date">
+        WITH LOVE · JANUARY 16, 2027
+      </p>
+
+    </section>
+
+  </main>
+
+  <footer>
+    made of memories, purple details & a lot of love <span>♡</span>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
