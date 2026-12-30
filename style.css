@@ -357,34 +357,24 @@ h2 {
   max-width: 800px;
   margin: 45px auto 0;
   display: grid;
-  grid-template-columns: 1.2fr .8fr;
+  grid-template-columns: 1.2fr 1fr 1fr;
   gap: 18px;
-  align-items: center;
+  align-items: start;
 }
 
 .gallery figure {
   margin: 0;
 }
 
+/* no more chopping off half the photo, thanks */
 .gallery img {
   width: 100%;
+  height: auto;
   display: block;
-  object-fit: cover;
+  object-fit: contain;
   border: 1px solid rgba(224,205,248,.3);
   padding: 7px;
   background: rgba(255,255,255,.06);
-}
-
-.gallery-large img {
-  height: 390px;
-}
-
-.gallery-small img {
-  height: 300px;
-}
-
-.gallery-extra img {
-  height: 340px;
 }
 
 .gallery figcaption {
@@ -533,18 +523,6 @@ footer span {
   .gallery {
     grid-template-columns: 1fr;
     max-width: 390px;
-  }
-
-  .gallery-large img {
-    height: 340px;
-  }
-
-  .gallery-small img {
-    height: 320px;
-  }
-
-  .gallery-extra img {
-    height: 340px;
   }
 
   .countdown {

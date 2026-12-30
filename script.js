@@ -1,6 +1,7 @@
+// made while listening to bleood, don't judge the code
 
 // Birthday countdown
-const birthday = new Date("January 16, 2027 00:00:00").getTime();
+const birthday = new Date(2027, 0, 16, 0, 0, 0).getTime();
 
 function updateCountdown() {
   const now = new Date().getTime();
@@ -17,7 +18,8 @@ function updateCountdown() {
   const secondsElement = document.getElementById("seconds");
 
   if (distance < 0) {
-    document.getElementById("countdown").innerHTML =
+    // #countdown was the whole section, RIP to that bug
+    document.getElementById("countdownNumbers").innerHTML =
       "HAPPY BIRTHDAY, SALMA! ♡";
     return;
   }
@@ -37,6 +39,8 @@ function openLetter() {
     behavior: "smooth"
   });
 }
+// turns out buttons need a click listener, who knew
+document.getElementById("openNote").addEventListener("click", openLetter);
 
 // Little reminders
 const reminders = [
@@ -50,16 +54,20 @@ const reminders = [
 let reminderIndex = 0;
 
 function showReminder() {
-  const reminderElement = document.getElementById("reminder");
+  // #reminder doesn't exist smh, it's #surpriseText
+  const reminderElement = document.getElementById("surpriseText");
 
   reminderElement.textContent = reminders[reminderIndex];
 
   reminderIndex = (reminderIndex + 1) % reminders.length;
 }
+document.getElementById("nextSurprise").addEventListener("click", showReminder);
 
 // Reveal the secret message
 function revealSecret() {
-  const secret = document.getElementById("secret-message");
+  // #secret-message was a typo and .show never existed lol
+  const secret = document.getElementById("secretMessage");
 
-  secret.classList.toggle("show");
+  secret.classList.toggle("hidden");
 }
+document.getElementById("secretButton").addEventListener("click", revealSecret);
