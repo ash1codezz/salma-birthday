@@ -48,6 +48,7 @@ const reminders = [
   "You never have to hide your feelings from me.",
   "I'm always grateful that life brought us together.",
   "And yes, your favorite chef is always here for you!",
+  " Ana b7bk w bmoot feky awy ya soly, بحبك ♡",
   "You deserve every beautiful thing life has to offer."
 ];
 
